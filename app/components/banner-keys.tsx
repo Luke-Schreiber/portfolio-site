@@ -43,4 +43,3 @@ export function BannerKeys({ mainKeysVisible, availableWidth }: BannerKeysProps)
     </div>
   )
 }
-

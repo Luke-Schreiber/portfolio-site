@@ -275,4 +275,3 @@ function CollapsibleSection({ title, isCollapsed, onToggle, children }: Collapsi
     </section>
   )
 }
-

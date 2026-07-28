@@ -119,4 +119,3 @@ export function ScrollableArtSection({ pieces }: { pieces: ArtPiece[] }) {
     </div>
   )
 }
-

@@ -67,4 +67,3 @@ export function CareerSection({
     </section>
   )
 }
-

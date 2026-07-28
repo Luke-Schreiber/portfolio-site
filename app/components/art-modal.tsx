@@ -258,4 +258,3 @@ export function ArtModal({ piece, onClose, onNavigate, pieces, onAllArtClick }: 
     </div>
   )
 }
-

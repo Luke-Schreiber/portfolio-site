@@ -57,4 +57,3 @@ export function KeyboardKey({ letter, className = "" }: KeyboardKeyProps) {
     </button>
   )
 }
-

@@ -228,4 +228,3 @@ export function ProjectsSection({ className = "" }: { className?: string }) {
     </section>
   )
 }
-

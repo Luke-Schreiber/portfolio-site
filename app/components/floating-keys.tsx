@@ -50,4 +50,3 @@ export function FloatingKeys({ onVisibilityChange, className = "" }: FloatingKey
     </div>
   )
 }
-

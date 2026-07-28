@@ -19,4 +19,3 @@ export function TechBubble({ name, link }: TechBubbleProps) {
     </Link>
   )
 }
-
